@@ -1,0 +1,10 @@
+node_modules/
+dist/
+output/
+*.js
+!vitest.config.ts
+.playwright-cli/
+.zcode
+.firecrawl
+done/
+.env
